@@ -117,7 +117,29 @@ const studentsClass: Student[] = [
 ]
 
 // 16) Crea un'interfaccia base "Veicolo" e estendila per creare "Auto".
+
+interface Veicolo {
+  marca: string
+  anno: number
+}
+
+interface Auto extends Veicolo {
+  auto: boolean
+}
+
 // 17) Crea un oggetto che implementi l'interfaccia Auto.
+
+const concessionaria: Auto = {
+  marca: "Audi",
+  anno: 2022,
+  auto: true,
+}
+
 // 18) Cosa sono i Generics in TypeScript?
+
+// I "generics" in TS sono dei placeholder che andranno sostituiti nell'utilizzo con dei valori di TIPO;
+// possono servire in alcune situazioni come nelle interfacce per renderle più versatili e riutilizzabili
+
 // 19) È possibile avere più tipi generici in un'interfaccia?
+
 // 20) Crea un'interfaccia generica per una risposta API.
